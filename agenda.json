@@ -1,125 +1,244 @@
 {
-  "total": 17,
-  "generado": "2026-12-01 19:33 CDMX",
+  "total": 34,
+  "generado": "2026-12-03 00:56 CDMX",
   "streams": [
     {
-      "nombre": "CONCACAF Campeonato Femenino / Canadá vs. México 4:00PM - TUDN USA",
+      "nombre": "Mundial de Natación / Sesión vespertina 5:00AM - DSports 2",
       "logo": "",
-      "homelogo": "https://flagcdn.com/w320/ca.png",
-      "awaylogo": "https://flagcdn.com/w320/mx.png",
-      "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
+      "homelogo": "",
+      "awaylogo": "",
+      "url": "https://streamxhd1.com/live1.php?stream=dsports2"
     },
     {
-      "nombre": "Liga Colombia / Atlético Bucaramanga vs. Deportivo Cali 5:20PM - Win Sports +",
+      "nombre": "Mundial Sub-17 / Italia vs. Bélgica | Octavos de Final 7:00AM - DSports",
       "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
-      "url": "https://streamxhd1.com/live1.php?stream=winplus"
+      "homelogo": "https://flagcdn.com/w320/it.png",
+      "awaylogo": "https://www.thesportsdb.com/images/icons/svg/flags/Belgium.svg",
+      "url": "https://streamxhd1.com/live1.php?stream=dsports"
     },
     {
-      "nombre": "Liga Colombia / Atlético Bucaramanga vs. Deportivo Cali 5:20PM - Win Sports",
+      "nombre": "Mundial Sub-17 / Croacia vs. Argentina | Octavos de Final 8:00AM - DSports Plus",
       "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
-      "url": "https://streamxhd1.com/live1.php?stream=winsports"
+      "homelogo": "https://flagcdn.com/w320/hr.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+      "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
     },
     {
-      "nombre": "Copa del Caribe / Portmore United vs. Mount Pleasant 6:00PM - Disney +",
+      "nombre": "Mundial Sub-17 / Croacia vs. Argentina | Octavos de Final 8:00AM - TyC Sports",
       "logo": "",
-      "homelogo": "https://upload.wikimedia.org/wikipedia/en/3/36/Portmore_United.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-      "awaylogo": "https://upload.wikimedia.org/wikipedia/en/1/19/Mount_Pleasant_Football_Academy_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-      "url": "https://streamxhd1.com/live1.php?stream=disney2"
+      "homelogo": "https://flagcdn.com/w320/hr.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+      "url": "https://streamxhd1.com/live1.php?stream=tycsports"
     },
     {
-      "nombre": "NBA / Philadelphia 76ers vs. Memphis Grizzlies 6:00PM - NBA League Pass 1",
+      "nombre": "Mundial Sub-17 / Brasil vs. Marruecos | Octavos de Final 9:00AM - DSports 2",
       "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba1"
+      "homelogo": "https://flagcdn.com/w320/br.png",
+      "awaylogo": "https://www.thesportsdb.com/images/icons/svg/flags/Morocco.svg",
+      "url": "https://streamxhd1.com/live1.php?stream=dsports2"
     },
     {
-      "nombre": "NBA / Cleveland Cavaliers vs. Indiana Pacers 6:00PM - NBA League Pass 2",
+      "nombre": "Mundial Sub-17 / España vs. Irlanda | Octavos de Final 10:00AM - DSports Plus",
       "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba2"
+      "homelogo": "https://flagcdn.com/w320/es.png",
+      "awaylogo": "https://static.futbolenlatv.com/img/32/20130521060225_republica-irlanda.webp",
+      "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
     },
     {
-      "nombre": "NBA / Miami Heat vs. Atlanta Hawks 6:30PM - NBA League Pass 3",
+      "nombre": "Liga Arabia Saudita / Al Hilal vs. Al Diriyah 11:30AM - FOX Deportes USA",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+      "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+    },
+    {
+      "nombre": "Copa del Rey / Atlético Paso vs. Sevilla 12:00PM - ESPN +",
+      "logo": "",
+      "homelogo": "",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
+    },
+    {
+      "nombre": "Copa del Rey / Real Ávila vs. Getafe 12:00PM - ESPN +",
+      "logo": "",
+      "homelogo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Real_%C3%81vila_CF_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espnplus2"
+    },
+    {
+      "nombre": "Copa de Países Bajos / Ajax vs. Den Bosch 2:00PM - DSports Plus",
+      "logo": "",
+      "homelogo": "",
+      "awaylogo": "",
+      "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+    },
+    {
+      "nombre": "Copa del Rey / Amorebieta vs. Osasuna 2:00PM - ESPN +",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12587.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espnplus3"
+    },
+    {
+      "nombre": "Copa del Rey / Coria vs. Málaga 2:00PM - ESPN +",
+      "logo": "",
+      "homelogo": "",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espnplus4"
+    },
+    {
+      "nombre": "Copa del Rey / Real Jaén vs. Valencia 2:00PM - ESPN +",
+      "logo": "",
+      "homelogo": "",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espnplus5"
+    },
+    {
+      "nombre": "Copa del Rey / Real Zaragoza vs. Burgos 2:00PM - ESPN +",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espnplus6"
+    },
+    {
+      "nombre": "Premier League / Tottenham vs. Fulham 2:00PM - Disney +",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "url": "https://streamxhd1.com/live1.php?stream=disney1"
+    },
+    {
+      "nombre": "Premier League / Tottenham vs. Fulham 2:00PM - ESPN 2",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espn2"
+    },
+    {
+      "nombre": "Premier League / Tottenham vs. Fulham 2:00PM - ESPN 2 AR",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+    },
+    {
+      "nombre": "Premier League / Tottenham vs. Fulham 2:00PM - Universo",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "url": "https://streamxhd1.com/live1.php?stream=universo"
+    },
+    {
+      "nombre": "Copa Italia / Juventus vs. Sassuolo 2:00PM - DSports",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+      "url": "https://streamxhd1.com/live1.php?stream=dsports"
+    },
+    {
+      "nombre": "Copa Chile / Coquimbo Unido vs. Universidad de Chile | Semifinal Ida 3:00PM - TNT Sports Chile",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png",
+      "url": "https://streamxhd1.com/live1.php?stream=tntsportschile"
+    },
+    {
+      "nombre": "Liga Uruguay / Liverpool vs. Peñarol 5:00PM - Evento 1",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+      "url": "https://stream04.lat/libre/live1.php?stream=disney2"
+    },
+    {
+      "nombre": "NHL / Toronto Maple Leafs vs. Florida Panthers 6:00PM - Disney +",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
+      "url": "https://streamxhd1.com/live1.php?stream=disney3"
+    },
+    {
+      "nombre": "NBA / Miami Heat vs. Washington Wizards 6:30PM - Prime Video",
       "logo": "",
       "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba3"
-    },
-    {
-      "nombre": "NBA / Chicago Bulls vs. New York Knicks 7:00PM - Prime Video",
-      "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "url": "https://streamxhd1.com/live1.php?stream=amazon1"
     },
     {
-      "nombre": "NBA / Chicago Bulls vs. New York Knicks 7:00PM - NBA League Pass 4",
+      "nombre": "NBA / Miami Heat vs. Washington Wizards 6:30PM - NBA League Pass 1",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "url": "https://streamxhd1.com/live1.php?stream=nba1"
+    },
+    {
+      "nombre": "NHL / Philadelphia Flyers vs. New York Islanders 6:30PM - Disney +",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+      "url": "https://streamxhd1.com/live1.php?stream=disney4"
+    },
+    {
+      "nombre": "NBA / Chicago Bulls vs. Cleveland Cavaliers 7:00PM - NBA League Pass 2",
       "logo": "",
       "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba4"
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "url": "https://streamxhd1.com/live1.php?stream=nba2"
     },
     {
-      "nombre": "NHL / Boston Bruins vs. Colorado Avalanche 7:00PM - ESPN 3",
+      "nombre": "NFL / Los Angeles Rams vs. Kansas City Chiefs 7:15PM - ESPN 5",
       "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
-      "url": "https://streamxhd1.com/live1.php?stream=espn3"
+      "homelogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "url": "https://streamxhd1.com/live1.php?stream=espn5"
     },
     {
-      "nombre": "CONCACAF Campeonato Femenino / Estados Unidos vs. Jamaica 7:30PM - TUDN USA",
+      "nombre": "NFL / Los Angeles Rams vs. Kansas City Chiefs 7:15PM - Prime Video",
       "logo": "",
-      "homelogo": "https://flagcdn.com/w320/us.png",
-      "awaylogo": "https://flagcdn.com/w320/jm.png",
-      "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-    },
-    {
-      "nombre": "Liga Colombia / América de Cali vs. Millonarios 7:30PM - Win Sports +",
-      "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8109.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
-      "url": "https://streamxhd1.com/live1.php?stream=winplus"
-    },
-    {
-      "nombre": "NBA / Houston Rockets vs. Toronto Raptors 7:30PM - NBA League Pass 5",
-      "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba5"
-    },
-    {
-      "nombre": "NBA / Phoenix Suns vs. Los Angeles Clippers 8:00PM - NBA League Pass 6",
-      "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba6"
-    },
-    {
-      "nombre": "NBA / Golden State Warriors vs. Utah Jazz 9:00PM - NBA League Pass 7",
-      "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/uta.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba7"
-    },
-    {
-      "nombre": "NBA / Portland Trail Blazers vs. Minnesota Timberwolves 10:00PM - Prime Video",
-      "logo": "",
-      "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "url": "https://streamxhd1.com/live1.php?stream=amazon2"
     },
     {
-      "nombre": "NBA / Portland Trail Blazers vs. Minnesota Timberwolves 10:00PM - NBA League Pass 8",
+      "nombre": "Liga MX / Monterrey vs. Guadalajara | Semifinal Ida 9:00PM - Canal 5 MX",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+      "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
+    },
+    {
+      "nombre": "Liga MX / Monterrey vs. Guadalajara | Semifinal Ida 9:00PM - TUDN MX",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+      "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+    },
+    {
+      "nombre": "Liga MX / Monterrey vs. Guadalajara | Semifinal Ida 9:00PM - Azteca 7",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+      "url": "https://streamxhd1.com/live1.php?stream=azteca7"
+    },
+    {
+      "nombre": "Liga MX / Monterrey vs. Guadalajara | Semifinal Ida 9:00PM - TUDN USA",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+      "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
+    },
+    {
+      "nombre": "NBA / Portland Trail Blazers vs. Utah Jazz 9:00PM - NBA League Pass 3",
       "logo": "",
       "homelogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "url": "https://streamxhd1.com/live1.php?stream=nba8"
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nba/500/uta.png",
+      "url": "https://streamxhd1.com/live1.php?stream=nba3"
+    },
+    {
+      "nombre": "NHL / Seattle Kraken vs. Dallas Stars 9:00PM - Disney +",
+      "logo": "",
+      "homelogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
+      "awaylogo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
+      "url": "https://streamxhd1.com/live1.php?stream=disney5"
     }
   ]
 }
