@@ -10,6 +10,7 @@ CDMX = ZoneInfo("America/Mexico_City")
 LIMA = ZoneInfo("America/Lima")
 PATH = "/eventos.json"
 VERI = "https://streamveri.xyz"
+LOGO_DEFAULT = "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png"
 
 def obtener_dominios():
     with urllib.request.urlopen(VERI, timeout=15) as r:
@@ -56,6 +57,12 @@ def format_time(dt):
 def clean_name(name):
     return name.strip() if name else ""
 
+def limpiar_logo(valor):
+    valor = (valor or "").strip()
+    if not valor.startswith("http"):
+        return LOGO_DEFAULT
+    return valor
+
 def main():
     data = obtener_json()
 
@@ -80,12 +87,9 @@ def main():
 
                 time_str = format_time(dt)
                 
-                logo = event.get("logo", "") or ""
-                if not logo.startswith("http"):
-                    logo = ""
-                
-                homelogo = event.get("homeLogo", "") or ""
-                awaylogo = event.get("awayLogo", "") or ""
+                logo = limpiar_logo(event.get("logo", ""))
+                homelogo = limpiar_logo(event.get("homeLogo", ""))
+                awaylogo = limpiar_logo(event.get("awayLogo", ""))
                 
                 servers = [s for s in event.get("servers", []) if s.get("active", True)]
                 
@@ -107,8 +111,8 @@ def main():
                     item = {
                         "nombre": nombre,
                         "logo": logo,
-                        "homelogo": homelogo if homelogo.startswith("http") else "",
-                        "awaylogo": awaylogo if awaylogo.startswith("http") else "",
+                        "homelogo": homelogo,
+                        "awaylogo": awaylogo,
                         "url": url,
                         "_dt": dt
                     }
