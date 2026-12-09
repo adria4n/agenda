@@ -1,220 +1,220 @@
 {
   "total": 31,
-  "generado": "2026-12-09 14:34 CDMX",
+  "generado": "2026-12-09 15:33 CDMX",
   "streams": [
     {
       "nombre": "LaLiga / Rayo Vallecano vs. Athletic Club 1:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney3"
     },
     {
       "nombre": "LaLiga / Rayo Vallecano vs. Athletic Club 1:00PM - ESPN Deportes",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
     },
     {
       "nombre": "Championship / Southampton vs. Burnley 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney11"
     },
     {
       "nombre": "Champions League / Arsenal vs. Real Madrid 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney4"
     },
     {
       "nombre": "Champions League / Arsenal vs. Real Madrid 2:00PM - ESPN",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn"
     },
     {
       "nombre": "Champions League / Arsenal vs. Real Madrid 2:00PM - FOX Sports 1 AR",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
     },
     {
       "nombre": "Champions League / Borussia Dortmund vs. Inter de Milán 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney5"
     },
     {
       "nombre": "Champions League / Borussia Dortmund vs. Inter de Milán 2:00PM - ESPN 3",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn3"
     },
     {
       "nombre": "Champions League / Borussia Dortmund vs. Inter de Milán 2:00PM - ESPN 2 AR",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
     },
     {
       "nombre": "Champions League / Liverpool vs. Porto 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney6"
     },
     {
       "nombre": "Champions League / Liverpool vs. Porto 2:00PM - ESPN 2",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn2"
     },
     {
       "nombre": "Champions League / Liverpool vs. Porto 2:00PM - FOX Sports 2 AR",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
     },
     {
       "nombre": "Champions League / Liverpool vs. Porto 2:00PM - TUDN USA",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
       "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
     },
     {
       "nombre": "Champions League / PSV Eindhoven vs. Atlético Madrid 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney7"
     },
     {
       "nombre": "Champions League / PSV Eindhoven vs. Atlético Madrid 2:00PM - ESPN 5",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn5"
     },
     {
       "nombre": "Champions League / PSV Eindhoven vs. Atlético Madrid 2:00PM - ESPN AR",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "url": "https://streamxhd1.com/live1.php?stream=espnar"
     },
     {
       "nombre": "Champions League / LASK vs. Fenerbahçe 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney8"
     },
     {
       "nombre": "Champions League / LASK vs. Fenerbahçe 2:00PM - ESPN 7",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn7"
     },
     {
       "nombre": "Champions League / Stuttgart vs. Lille 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney9"
     },
     {
       "nombre": "Champions League / Stuttgart vs. Lille 2:00PM - ESPN 6",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn6"
     },
     {
       "nombre": "Champions League / Lens vs. Bodø/Glimt 2:00PM - Disney +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney10"
     },
     {
       "nombre": "Champions League / Lens vs. Bodø/Glimt 2:00PM - ESPN 4",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn4"
     },
     {
       "nombre": "LaLiga Hypermotion / FC Andorra vs. Mallorca 2:00PM - LaLiga Hypermotion 2",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
       "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion2"
     },
     {
       "nombre": "LaLiga Hypermotion / Castellón vs. Eibar 2:00PM - ESPN +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
       "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
     },
     {
       "nombre": "LaLiga Hypermotion / Granada vs. Tenerife 2:00PM - LaLiga Hypermotion",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
       "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
     },
     {
       "nombre": "Amistoso Internacional / Perú vs. Panamá 5:00PM - América TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://flagcdn.com/w320/pe.png",
       "awaylogo": "https://flagcdn.com/w320/pa.png",
       "url": "https://streamxhd1.com/live1.php?stream=americatv"
     },
     {
       "nombre": "Liga Colombia / Atlético Nacional vs. Once Caldas 6:30PM - Win Sports",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
       "url": "https://streamxhd1.com/live1.php?stream=winsports"
     },
     {
       "nombre": "Liga Colombia / Independiente Santa Fe vs. Independiente Medellín 6:30PM - Win Sports +",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
       "url": "https://streamxhd1.com/live1.php?stream=winplus"
     },
     {
       "nombre": "Liga MX Femenil / Guadalajara vs. Monterrey 8:07PM - Prime Video",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
       "url": "https://streamxhd1.com/live1.php?stream=amazon1"
     },
     {
       "nombre": "Liga MX Femenil / Guadalajara vs. Monterrey 8:07PM - Universo",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
       "url": "https://streamxhd1.com/live1.php?stream=universo"
     },
     {
       "nombre": "Liga MX Femenil / Guadalajara vs. Monterrey 8:07PM - FOX Deportes USA",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
       "awaylogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
       "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
