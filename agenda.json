@@ -1,6 +1,6 @@
 {
   "total": 23,
-  "generado": "2026-12-11 16:00 CDMX",
+  "generado": "2026-12-11 16:06 CDMX",
   "streams": [
     {
       "nombre": "Liga Arabia Saudita / Al Qadisiya vs. Al Fateh 5:40AM - FOX Deportes USA",
@@ -25,7 +25,7 @@
     },
     {
       "nombre": "Superliga Turquía / Çorum FK vs. Amedspor 11:00AM - Disney",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/128.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney1"
@@ -74,7 +74,7 @@
     },
     {
       "nombre": "LaLiga Hypermotion / Almería vs. Albacete 1:30PM - LaLiga Hypermotion",
-      "logo": "https://media.api-sports.io/football/leagues/140.png",
+      "logo": "https://media.api-sports.io/football/leagues/141.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
