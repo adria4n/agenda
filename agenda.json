@@ -1,6 +1,6 @@
 {
   "total": 23,
-  "generado": "2026-12-11 14:54 CDMX",
+  "generado": "2026-12-11 15:16 CDMX",
   "streams": [
     {
       "nombre": "Liga Arabia Saudita / Al Qadisiya vs. Al Fateh 5:40AM - FOX Deportes USA",
@@ -12,8 +12,8 @@
     {
       "nombre": "Liga Arabia Saudita / Al Kholood vs. Al Hilal 8:50AM - FOX Deportes USA",
       "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "homelogo": "https://media.api-sports.io/football/teams/10509.png",
+      "awaylogo": "https://media.api-sports.io/football/teams/5236.png",
       "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
     },
     {
@@ -27,21 +27,21 @@
       "nombre": "Superliga Turquía / Çorum FK vs. Amedspor 11:00AM - Disney",
       "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "awaylogo": "https://media.api-sports.io/football/teams/28241.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney1"
     },
     {
       "nombre": "2. Bundesliga / Magdeburgo vs. Núremberg 11:30AM - FOX Sports 3 AR",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/79.png",
+      "homelogo": "https://media.api-sports.io/football/leagues/79.png",
+      "awaylogo": "https://media.api-sports.io/football/leagues/79.png",
       "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
     },
     {
       "nombre": "2. Bundesliga / Arminia Bielefeld vs. Kaiserslautern 11:30AM - Disney +",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
-      "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/79.png",
+      "homelogo": "https://media.api-sports.io/football/leagues/79.png",
+      "awaylogo": "https://media.api-sports.io/football/leagues/79.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney2"
     },
     {
