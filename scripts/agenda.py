@@ -12,16 +12,16 @@ VERI = "https://streamveri.xyz"
 LOGO_DEFAULT = "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png"
 
 LOGOS_LIGAS = {
-    " nba": "https://media.api-sports.io/basketball/leagues/12.png",
-    " nba regular season": "https://media.api-sports.io/basketball/leagues/12.png",
-    " nba playoffs": "https://media.api-sports.io/basketball/leagues/12.png",
-    " nba finals": "https://media.api-sports.io/basketball/leagues/12.png",
+    "nba": "https://media.api-sports.io/basketball/leagues/12.png",
+    "nba regular season": "https://media.api-sports.io/basketball/leagues/12.png",
+    "nba playoffs": "https://media.api-sports.io/basketball/leagues/12.png",
+    "nba finals": "https://media.api-sports.io/basketball/leagues/12.png",
     "national basketball association": "https://media.api-sports.io/basketball/leagues/12.png",
     "basketball nba": "https://media.api-sports.io/basketball/leagues/12.png",
     "baloncesto nba": "https://media.api-sports.io/basketball/leagues/12.png",
     "wnba": "https://media.api-sports.io/basketball/leagues/13.png",
     "womens nba": "https://media.api-sports.io/basketball/leagues/13.png",
-    " nba g league": "https://media.api-sports.io/basketball/leagues/14.png",
+    "nba g league": "https://media.api-sports.io/basketball/leagues/14.png",
     "g league": "https://media.api-sports.io/basketball/leagues/14.png",
     "ncaa basketball": "https://media.api-sports.io/basketball/leagues/36.png",
     "ncaa": "https://media.api-sports.io/basketball/leagues/36.png",
@@ -51,7 +51,7 @@ LOGOS_LIGAS = {
     "wbc": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
     "wba": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
     "ibf": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
-    "【entity-wbo¦canonical_name=WBO】": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
+    "wbo": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
     "pelea boxeo": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
     "pelea": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
     "boxeo wbc": "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png",
@@ -303,18 +303,18 @@ def buscar_logo_liga(league_parent, league_event, code_event):
     parent = normalizar(league_parent)
     ev = normalizar(league_event)
     code = normalizar(code_event)
-    if "super lig" in ev or "super lig" in parent or "super liga" in ev or "super liga" in parent or ev == "super lig" or parent == "super lig" or ev == "super liga" or parent == "super liga":
+    if "nba" in ev or "nba" in parent or code == "nba" or "national basketball" in ev or "national basketball" in parent:
+        return "https://media.api-sports.io/basketball/leagues/12.png"
+    if "super lig" in ev or "super lig" in parent or "super liga" in ev or "super liga" in parent:
         if "argentina" not in ev and "argentina" not in parent:
             return "https://media.api-sports.io/football/leagues/203.png"
-    if any(x in (ev, parent, code) for x in ["nba", "national basketball"]):
-        return LOGOS_LIGAS.get("nba", LOGO_DEFAULT)
-    if any(x in (ev, parent) for x in ["box", "boxeo", "boxing"]) or code in ["box", "wbc", "wba", "ibf", "wbo"]:
+    if "box" in ev or "box" in parent or "boxeo" in ev or "boxeo" in parent or code in ["box", "wbc", "wba", "ibf", "wbo"]:
         return "https://a3.espncdn.com/combiner/i?img=%2Fredesign%2Fassets%2Fimg%2Ficons%2FESPN%2Dicon%2Dboxing.png"
     if "ufc" in ev or "ufc" in parent or code in ["ufc", "mma"]:
         return LOGOS_LIGAS.get("ufc", LOGO_DEFAULT)
-    if "nfl" in (ev, parent, code) or "futbol americano" in (ev, parent):
+    if "nfl" in ev or "nfl" in parent or code == "nfl" or "futbol americano" in ev or "futbol americano" in parent:
         return LOGOS_LIGAS.get("nfl", LOGO_DEFAULT)
-    if "mlb" in (ev, parent, code) or "beisbol" in (ev, parent):
+    if "mlb" in ev or "mlb" in parent or code == "mlb" or "beisbol" in ev or "beisbol" in parent:
         return LOGOS_LIGAS.get("mlb", LOGO_DEFAULT)
     for nombre in [ev, parent]:
         if nombre and nombre in LOGOS_LIGAS:
