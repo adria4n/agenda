@@ -1,6 +1,6 @@
 {
   "total": 23,
-  "generado": "2026-12-11 15:29 CDMX",
+  "generado": "2026-12-11 15:36 CDMX",
   "streams": [
     {
       "nombre": "Liga Arabia Saudita / Al Qadisiya vs. Al Fateh 5:40AM - FOX Deportes USA",
@@ -25,21 +25,21 @@
     },
     {
       "nombre": "Superliga Turquía / Çorum FK vs. Amedspor 11:00AM - Disney",
-      "logo": "https://media.api-sports.io/football/leagues/327.png",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney1"
     },
     {
       "nombre": "2. Bundesliga / Magdeburgo vs. Núremberg 11:30AM - FOX Sports 3 AR",
-      "logo": "https://media.api-sports.io/football/leagues/78.png",
+      "logo": "https://media.api-sports.io/football/leagues/79.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
     },
     {
       "nombre": "2. Bundesliga / Arminia Bielefeld vs. Kaiserslautern 11:30AM - Disney +",
-      "logo": "https://media.api-sports.io/football/leagues/78.png",
+      "logo": "https://media.api-sports.io/football/leagues/79.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney2"
@@ -74,7 +74,7 @@
     },
     {
       "nombre": "LaLiga Hypermotion / Almería vs. Albacete 1:30PM - LaLiga Hypermotion",
-      "logo": "https://media.api-sports.io/football/leagues/141.png",
+      "logo": "https://media.api-sports.io/football/leagues/140.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
@@ -102,28 +102,28 @@
     },
     {
       "nombre": "LaLiga / Elche vs. Sevilla 2:00PM - Disney +",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/140.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney7"
     },
     {
       "nombre": "LaLiga / Elche vs. Sevilla 2:00PM - ESPN 2",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/140.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn2"
     },
     {
       "nombre": "LaLiga / Elche vs. Sevilla 2:00PM - ESPN 2 AR",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/140.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
     },
     {
       "nombre": "LaLiga / Elche vs. Sevilla 2:00PM - ESPN Deportes",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/140.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
@@ -137,7 +137,7 @@
     },
     {
       "nombre": "Liga Ecuador / Mushuc Runa vs. Deportivo Cuenca 2:30PM - Zapping Sports",
-      "logo": "https://media.api-sports.io/football/leagues/289.png",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
