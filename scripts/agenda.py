@@ -11,282 +11,176 @@ PATH = "/eventos.json"
 VERI = "https://streamveri.xyz"
 LOGO_DEFAULT = "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png"
 
+LOGO_NBA = "https://a.espncdn.com/i/leagues/sport/basketball/【entity-nba¦canonical_name=NBA】.png"
+LOGO_BOX = "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png"
+LOGO_NFL = "https://a.espncdn.com/i/leagues/sport/football/nfl.png"
+LOGO_MLB = "https://a.espncdn.com/i/leagues/sport/baseball/mlb.png"
+LOGO_NHL = "https://a.espncdn.com/i/leagues/sport/hockey/nhl.png"
+LOGO_UFC = "https://a.espncdn.com/i/leagues/sport/mma/mma.png"
+
+CODE_TO_LOGO = {
+    "【entity-NBA¦canonical_name=NBA】": LOGO_NBA,
+    "WNBA": "https://a.espncdn.com/i/leagues/sport/basketball/wnba.png",
+    "【entity-NFL¦canonical_name=NFL】": LOGO_NFL,
+    "【entity-MLB¦canonical_name=MLB】": LOGO_MLB,
+    "【entity-NHL¦canonical_name=NHL】": LOGO_NHL,
+    "BOX": LOGO_BOX,
+    "BOXEO": LOGO_BOX,
+    "BOXING": LOGO_BOX,
+    "WBC": LOGO_BOX,
+    "WBA": LOGO_BOX,
+    "IBF": LOGO_BOX,
+    "【entity-WBO¦canonical_name=WBO】": LOGO_BOX,
+    "【entity-UFC¦canonical_name=UFC】": LOGO_UFC,
+    "MMA": LOGO_UFC,
+    "【entity-F1¦canonical_name=F1】": "https://media.api-sports.io/formula-1/leagues/1.png",
+    "【entity-ATP¦canonical_name=ATP】": "https://media.api-sports.io/tennis/leagues/1.png",
+    "【entity-WTA¦canonical_name=WTA】": "https://media.api-sports.io/tennis/leagues/2.png",
+}
+
+LOGOS_POR_LIGA_CODIGO = {
+    ("championship", "ENG"): "https://media.api-sports.io/football/leagues/40.png",
+    ("championship", "SCO"): "https://media.api-sports.io/football/leagues/180.png",
+    ("premier league", "ENG"): "https://media.api-sports.io/football/leagues/39.png",
+    ("premier league", "SCO"): "https://media.api-sports.io/football/leagues/179.png",
+    ("laliga", "ES"): "https://media.api-sports.io/football/leagues/140.png",
+    ("la liga", "ES"): "https://media.api-sports.io/football/leagues/140.png",
+    ("la liga 2", "ES"): "https://media.api-sports.io/football/leagues/141.png",
+    ("segunda division", "ES"): "https://media.api-sports.io/football/leagues/141.png",
+    ("serie a", "IT"): "https://media.api-sports.io/football/leagues/135.png",
+    ("serie a", "BR"): "https://media.api-sports.io/football/leagues/71.png",
+    ("serie b", "IT"): "https://media.api-sports.io/football/leagues/136.png",
+    ("serie b", "BR"): "https://media.api-sports.io/football/leagues/72.png",
+    ("bundesliga", "DE"): "https://media.api-sports.io/football/leagues/78.png",
+    ("bundesliga", "AT"): "https://media.api-sports.io/football/leagues/169.png",
+    ("2 bundesliga", "DE"): "https://media.api-sports.io/football/leagues/79.png",
+    ("ligue 1", "FR"): "https://media.api-sports.io/football/leagues/61.png",
+    ("ligue 2", "FR"): "https://media.api-sports.io/football/leagues/62.png",
+    ("primeira liga", "PT"): "https://media.api-sports.io/football/leagues/94.png",
+    ("eredivisie", "NL"): "https://media.api-sports.io/football/leagues/88.png",
+    ("super lig", "TR"): "https://media.api-sports.io/football/leagues/203.png",
+    ("liga mx", "MX"): "https://media.api-sports.io/football/leagues/262.png",
+    ("liga expansion mx", "MX"): "https://media.api-sports.io/football/leagues/263.png",
+    ("mls", "US"): "https://media.api-sports.io/football/leagues/253.png",
+    ("mls", "USA"): "https://media.api-sports.io/football/leagues/253.png",
+    ("primera division", "AR"): "https://media.api-sports.io/football/leagues/128.png",
+    ("primera division", "CL"): "https://media.api-sports.io/football/leagues/281.png",
+    ("primera division", "PE"): "https://media.api-sports.io/football/leagues/271.png",
+    ("primera division", "PY"): "https://media.api-sports.io/football/leagues/273.png",
+    ("primera division", "UY"): "https://media.api-sports.io/football/leagues/275.png",
+    ("primera division", "VE"): "https://media.api-sports.io/football/leagues/286.png",
+    ("primera division", "BO"): "https://media.api-sports.io/football/leagues/284.png",
+    ("primera division", "CR"): "https://media.api-sports.io/football/leagues/255.png",
+    ("primera division", "GT"): "https://media.api-sports.io/football/leagues/261.png",
+    ("primera division", "HN"): "https://media.api-sports.io/football/leagues/263.png",
+    ("primera a", "CO"): "https://media.api-sports.io/football/leagues/239.png",
+    ("liga pro", "EC"): "https://media.api-sports.io/football/leagues/289.png",
+    ("liga pro", "BE"): "https://media.api-sports.io/football/leagues/144.png",
+    ("nba", "US"): LOGO_NBA,
+    ("nba", "USA"): LOGO_NBA,
+    ("nba", "NBA"): LOGO_NBA,
+    ("boxeo", "BOX"): LOGO_BOX,
+    ("boxing", "BOX"): LOGO_BOX,
+    ("box", "BOX"): LOGO_BOX,
+    ("boxeo", "WBC"): LOGO_BOX,
+    ("boxeo", "WBA"): LOGO_BOX,
+    ("nfl", "US"): LOGO_NFL,
+    ("nfl", "USA"): LOGO_NFL,
+    ("mlb", "US"): LOGO_MLB,
+    ("nhl", "US"): LOGO_NHL,
+    ("champions league", "UEFA"): "https://media.api-sports.io/football/leagues/2.png",
+    ("europa league", "UEFA"): "https://media.api-sports.io/football/leagues/3.png",
+    ("conference league", "UEFA"): "https://media.api-sports.io/football/leagues/848.png",
+    ("copa libertadores", "CONMEBOL"): "https://media.api-sports.io/football/leagues/13.png",
+    ("copa sudamericana", "CONMEBOL"): "https://media.api-sports.io/football/leagues/11.png",
+    ("copa america", "CONMEBOL"): "https://media.api-sports.io/football/leagues/9.png",
+    ("gold cup", "CONCACAF"): "https://media.api-sports.io/football/leagues/22.png",
+    ("concacaf champions cup", "CONCACAF"): "https://media.api-sports.io/football/leagues/16.png",
+    ("world cup", "FIFA"): "https://media.api-sports.io/football/leagues/1.png",
+    ("mundial femenino", "FIFA"): "https://media.api-sports.io/football/leagues/108.png",
+    ("mundial femenino 2027", "FIFA"): "https://media.api-sports.io/football/leagues/108.png",
+    ("saudi pro league", "SA"): "https://media.api-sports.io/football/leagues/307.png",
+    ("liga arabia saudita", "SA"): "https://media.api-sports.io/football/leagues/307.png",
+}
+
 LOGOS_LIGAS = {
-    "【entity-nba¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
-    "【entity-nba regular season¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
-    "【entity-nba playoffs¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
-    "【entity-nba finals¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
-    "national basketball association": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
-    "【entity-basketball nba¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
-    "【entity-baloncesto nba¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/nba.png",
+    "nba": LOGO_NBA,
+    "national basketball association": LOGO_NBA,
+    "baloncesto nba": LOGO_NBA,
+    "basketball nba": LOGO_NBA,
+    "nba regular season": LOGO_NBA,
+    "nba playoffs": LOGO_NBA,
+    "nba finals": LOGO_NBA,
     "wnba": "https://a.espncdn.com/i/leagues/sport/basketball/wnba.png",
-    "womens 【entity-nba¦canonical_name=NBA】": "https://a.espncdn.com/i/leagues/sport/basketball/wnba.png",
-    "【entity-nba¦canonical_name=NBA】 g league": "https://a.espncdn.com/i/leagues/sport/basketball/nba-g-league.png",
-    "ncaa basketball": "https://a.espncdn.com/i/leagues/sport/basketball/mens-college-basketball.png",
-    "ncaa": "https://a.espncdn.com/i/leagues/sport/basketball/mens-college-basketball.png",
-    "euroleague": "https://media.api-sports.io/basketball/leagues/120.png",
-    "euroliga": "https://media.api-sports.io/basketball/leagues/120.png",
-    "eurocup": "https://media.api-sports.io/basketball/leagues/121.png",
-    "liga acb": "https://media.api-sports.io/basketball/leagues/117.png",
-    "acb": "https://media.api-sports.io/basketball/leagues/117.png",
-    "【entity-nfl¦canonical_name=NFL】": "https://a.espncdn.com/i/leagues/sport/football/nfl.png",
-    "national football league": "https://a.espncdn.com/i/leagues/sport/football/nfl.png",
-    "futbol americano": "https://a.espncdn.com/i/leagues/sport/football/nfl.png",
-    "futbol americano 【entity-nfl¦canonical_name=NFL】": "https://a.espncdn.com/i/leagues/sport/football/nfl.png",
-    "ncaa football": "https://a.espncdn.com/i/leagues/sport/football/college-football.png",
-    "college football": "https://a.espncdn.com/i/leagues/sport/football/college-football.png",
-    "mlb": "https://a.espncdn.com/i/leagues/sport/baseball/mlb.png",
-    "major league baseball": "https://a.espncdn.com/i/leagues/sport/baseball/mlb.png",
-    "beisbol": "https://a.espncdn.com/i/leagues/sport/baseball/mlb.png",
-    "beisbol mlb": "https://a.espncdn.com/i/leagues/sport/baseball/mlb.png",
-    "lmb": "https://a.espncdn.com/i/leagues/sport/baseball/mexican.png",
-    "liga mexicana de beisbol": "https://a.espncdn.com/i/leagues/sport/baseball/mexican.png",
-    "liga mexicana del pacifico": "https://a.espncdn.com/i/leagues/sport/baseball/mexican.png",
-    "lmp": "https://a.espncdn.com/i/leagues/sport/baseball/mexican.png",
-    "nhl": "https://a.espncdn.com/i/leagues/sport/hockey/nhl.png",
-    "national hockey league": "https://a.espncdn.com/i/leagues/sport/hockey/nhl.png",
-    "hockey": "https://a.espncdn.com/i/leagues/sport/hockey/nhl.png",
-    "boxeo": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "boxing": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "box": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "wbc": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "wba": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "ibf": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "wbo": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "boxeo wbc": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "boxeo wba": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "pelea boxeo": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "pelea": "https://a.espncdn.com/i/leagues/sport/boxing/boxing.png",
-    "ufc": "https://a.espncdn.com/i/leagues/sport/mma/mma.png",
-    "mma": "https://a.espncdn.com/i/leagues/sport/mma/mma.png",
-    "artes marciales": "https://a.espncdn.com/i/leagues/sport/mma/mma.png",
-    "atp": "https://media.api-sports.io/tennis/leagues/1.png",
-    "wta": "https://media.api-sports.io/tennis/leagues/2.png",
-    "tenis": "https://media.api-sports.io/tennis/leagues/1.png",
-    "tennis": "https://media.api-sports.io/tennis/leagues/1.png",
-    "australian open": "https://media.api-sports.io/tennis/leagues/3.png",
-    "roland garros": "https://media.api-sports.io/tennis/leagues/4.png",
-    "wimbledon": "https://media.api-sports.io/tennis/leagues/5.png",
-    "us open": "https://media.api-sports.io/tennis/leagues/6.png",
-    "formula 1": "https://media.api-sports.io/formula-1/leagues/1.png",
-    "f1": "https://media.api-sports.io/formula-1/leagues/1.png",
-    "motogp": "https://media.api-sports.io/motogp/leagues/1.png",
-    "nascar": "https://media.api-sports.io/nascar/leagues/1.png",
+    "nfl": LOGO_NFL,
+    "national football league": LOGO_NFL,
+    "futbol americano": LOGO_NFL,
+    "【entity-mlb¦canonical_name=MLB】": LOGO_MLB,
+    "【entity-major league baseball¦canonical_name=Major League Baseball】": LOGO_MLB,
+    "beisbol": LOGO_MLB,
+    "【entity-nhl¦canonical_name=NHL】": LOGO_NHL,
+    "national hockey league": LOGO_NHL,
+    "boxeo": LOGO_BOX,
+    "boxing": LOGO_BOX,
+    "box": LOGO_BOX,
+    "wbc": LOGO_BOX,
+    "wba": LOGO_BOX,
+    "ibf": LOGO_BOX,
+    "【entity-wbo¦canonical_name=WBO】": LOGO_BOX,
+    "pelea boxeo": LOGO_BOX,
+    "pelea": LOGO_BOX,
+    "【entity-ufc¦canonical_name=UFC】": LOGO_UFC,
+    "mma": LOGO_UFC,
+    "artes marciales": LOGO_UFC,
     "liga mx": "https://media.api-sports.io/football/leagues/262.png",
     "liga bbva mx": "https://media.api-sports.io/football/leagues/262.png",
-    "mexico liga mx": "https://media.api-sports.io/football/leagues/262.png",
-    "primera division mexico": "https://media.api-sports.io/football/leagues/262.png",
     "liga expansion mx": "https://media.api-sports.io/football/leagues/263.png",
     "liga mx femenil": "https://media.api-sports.io/football/leagues/265.png",
-    "liga femenil mx": "https://media.api-sports.io/football/leagues/265.png",
-    "copa mx": "https://media.api-sports.io/football/leagues/264.png",
     "mls": "https://media.api-sports.io/football/leagues/253.png",
     "major league soccer": "https://media.api-sports.io/football/leagues/253.png",
-    "usa mls": "https://media.api-sports.io/football/leagues/253.png",
-    "usl championship": "https://media.api-sports.io/football/leagues/254.png",
-    "us open cup": "https://media.api-sports.io/football/leagues/255.png",
-    "canada premier league": "https://media.api-sports.io/football/leagues/258.png",
-    "canadian premier league": "https://media.api-sports.io/football/leagues/258.png",
-    "primera division argentina": "https://media.api-sports.io/football/leagues/128.png",
-    "liga profesional argentina": "https://media.api-sports.io/football/leagues/128.png",
-    "argentina primera division": "https://media.api-sports.io/football/leagues/128.png",
-    "primera nacional": "https://media.api-sports.io/football/leagues/131.png",
-    "primera b nacional": "https://media.api-sports.io/football/leagues/131.png",
-    "primera b metropolitana": "https://media.api-sports.io/football/leagues/132.png",
-    "copa argentina": "https://media.api-sports.io/football/leagues/130.png",
-    "primera division chile": "https://media.api-sports.io/football/leagues/281.png",
-    "chile primera division": "https://media.api-sports.io/football/leagues/281.png",
-    "primera b chile": "https://media.api-sports.io/football/leagues/282.png",
-    "copa chile": "https://media.api-sports.io/football/leagues/568.png",
-    "primera division paraguay": "https://media.api-sports.io/football/leagues/273.png",
-    "paraguay primera division": "https://media.api-sports.io/football/leagues/273.png",
-    "division de honor paraguay": "https://media.api-sports.io/football/leagues/273.png",
-    "division intermedia paraguay": "https://media.api-sports.io/football/leagues/274.png",
-    "copa paraguay": "https://media.api-sports.io/football/leagues/275.png",
-    "primera division uruguay": "https://media.api-sports.io/football/leagues/275.png",
-    "uruguay primera division": "https://media.api-sports.io/football/leagues/275.png",
-    "campeonato uruguayo": "https://media.api-sports.io/football/leagues/275.png",
-    "segunda division uruguay": "https://media.api-sports.io/football/leagues/276.png",
-    "brasileirao": "https://media.api-sports.io/football/leagues/71.png",
-    "brasil serie a": "https://media.api-sports.io/football/leagues/71.png",
-    "serie a brasil": "https://media.api-sports.io/football/leagues/71.png",
-    "brasil serie b": "https://media.api-sports.io/football/leagues/72.png",
-    "brasil serie c": "https://media.api-sports.io/football/leagues/75.png",
-    "copa do brasil": "https://media.api-sports.io/football/leagues/73.png",
-    "campeonato paulista": "https://media.api-sports.io/football/leagues/74.png",
-    "campeonato carioca": "https://media.api-sports.io/football/leagues/76.png",
-    "primera a colombia": "https://media.api-sports.io/football/leagues/239.png",
-    "colombia primera a": "https://media.api-sports.io/football/leagues/239.png",
-    "liga betplay": "https://media.api-sports.io/football/leagues/239.png",
-    "liga betplay dimayor": "https://media.api-sports.io/football/leagues/239.png",
-    "primera b colombia": "https://media.api-sports.io/football/leagues/240.png",
-    "copa colombia": "https://media.api-sports.io/football/leagues/242.png",
-    "primera division peru": "https://media.api-sports.io/football/leagues/271.png",
-    "peru liga 1": "https://media.api-sports.io/football/leagues/271.png",
-    "liga 1 peru": "https://media.api-sports.io/football/leagues/271.png",
-    "liga 2 peru": "https://media.api-sports.io/football/leagues/272.png",
-    "liga ecuador": "https://media.api-sports.io/football/leagues/289.png",
-    "liga pro ecuador": "https://media.api-sports.io/football/leagues/289.png",
-    "ecuador liga pro": "https://media.api-sports.io/football/leagues/289.png",
-    "serie a ecuador": "https://media.api-sports.io/football/leagues/289.png",
-    "liga pro": "https://media.api-sports.io/football/leagues/289.png",
-    "serie b ecuador": "https://media.api-sports.io/football/leagues/290.png",
-    "copa ecuador": "https://media.api-sports.io/football/leagues/569.png",
-    "primera division bolivia": "https://media.api-sports.io/football/leagues/284.png",
-    "bolivia primera division": "https://media.api-sports.io/football/leagues/284.png",
-    "primera division venezuela": "https://media.api-sports.io/football/leagues/286.png",
-    "venezuela primera division": "https://media.api-sports.io/football/leagues/286.png",
-    "liga futve": "https://media.api-sports.io/football/leagues/286.png",
-    "segunda division venezuela": "https://media.api-sports.io/football/leagues/287.png",
-    "primera division costa rica": "https://media.api-sports.io/football/leagues/255.png",
-    "costa rica primera division": "https://media.api-sports.io/football/leagues/255.png",
-    "liga promamerica": "https://media.api-sports.io/football/leagues/255.png",
-    "primera division panama": "https://media.api-sports.io/football/leagues/266.png",
-    "panama lpf": "https://media.api-sports.io/football/leagues/266.png",
-    "liga panamena": "https://media.api-sports.io/football/leagues/266.png",
-    "primera division honduras": "https://media.api-sports.io/football/leagues/263.png",
-    "honduras liga nacional": "https://media.api-sports.io/football/leagues/263.png",
-    "primera division guatemala": "https://media.api-sports.io/football/leagues/261.png",
-    "guatemala liga nacional": "https://media.api-sports.io/football/leagues/261.png",
-    "primera division el salvador": "https://media.api-sports.io/football/leagues/260.png",
-    "el salvador liga mayor": "https://media.api-sports.io/football/leagues/260.png",
-    "primera division nicaragua": "https://media.api-sports.io/football/leagues/265.png",
-    "ldf dominicana": "https://media.api-sports.io/football/leagues/259.png",
-    "cuba primera division": "https://media.api-sports.io/football/leagues/257.png",
-    "haiti ligue haitienne": "https://media.api-sports.io/football/leagues/262.png",
-    "jamaica premier league": "https://media.api-sports.io/football/leagues/264.png",
     "premier league": "https://media.api-sports.io/football/leagues/39.png",
-    "premier league inglaterra": "https://media.api-sports.io/football/leagues/39.png",
     "championship": "https://media.api-sports.io/football/leagues/40.png",
-    "league one": "https://media.api-sports.io/football/leagues/41.png",
-    "league two": "https://media.api-sports.io/football/leagues/42.png",
-    "fa cup": "https://media.api-sports.io/football/leagues/45.png",
-    "efl cup": "https://media.api-sports.io/football/leagues/48.png",
-    "carabao cup": "https://media.api-sports.io/football/leagues/48.png",
     "laliga": "https://media.api-sports.io/football/leagues/140.png",
     "la liga": "https://media.api-sports.io/football/leagues/140.png",
-    "la liga ea sports": "https://media.api-sports.io/football/leagues/140.png",
     "la liga 2": "https://media.api-sports.io/football/leagues/141.png",
-    "la liga hypermotion": "https://media.api-sports.io/football/leagues/141.png",
     "segunda division": "https://media.api-sports.io/football/leagues/141.png",
-    "segunda division espana": "https://media.api-sports.io/football/leagues/141.png",
-    "copa del rey": "https://media.api-sports.io/football/leagues/143.png",
     "serie a": "https://media.api-sports.io/football/leagues/135.png",
-    "serie a italia": "https://media.api-sports.io/football/leagues/135.png",
     "serie b": "https://media.api-sports.io/football/leagues/136.png",
-    "serie b italia": "https://media.api-sports.io/football/leagues/136.png",
-    "serie c": "https://media.api-sports.io/football/leagues/137.png",
-    "coppa italia": "https://media.api-sports.io/football/leagues/137.png",
     "bundesliga": "https://media.api-sports.io/football/leagues/78.png",
-    "bundesliga alemana": "https://media.api-sports.io/football/leagues/78.png",
     "2 bundesliga": "https://media.api-sports.io/football/leagues/79.png",
-    "3 liga alemana": "https://media.api-sports.io/football/leagues/80.png",
-    "dfb pokal": "https://media.api-sports.io/football/leagues/81.png",
     "ligue 1": "https://media.api-sports.io/football/leagues/61.png",
     "liga francesa": "https://media.api-sports.io/football/leagues/61.png",
-    "ligue 1 mcdonalds": "https://media.api-sports.io/football/leagues/61.png",
     "ligue 2": "https://media.api-sports.io/football/leagues/62.png",
-    "coupe de france": "https://media.api-sports.io/football/leagues/66.png",
     "primeira liga": "https://media.api-sports.io/football/leagues/94.png",
-    "liga portuguesa": "https://media.api-sports.io/football/leagues/94.png",
-    "liga portugal": "https://media.api-sports.io/football/leagues/94.png",
-    "segunda liga": "https://media.api-sports.io/football/leagues/95.png",
-    "taca de portugal": "https://media.api-sports.io/football/leagues/96.png",
     "eredivisie": "https://media.api-sports.io/football/leagues/88.png",
-    "liga holandesa": "https://media.api-sports.io/football/leagues/88.png",
-    "eerste divisie": "https://media.api-sports.io/football/leagues/89.png",
-    "knvb beker": "https://media.api-sports.io/football/leagues/90.png",
     "super lig": "https://media.api-sports.io/football/leagues/203.png",
     "super liga turquia": "https://media.api-sports.io/football/leagues/203.png",
     "super liga turca": "https://media.api-sports.io/football/leagues/203.png",
     "liga turca": "https://media.api-sports.io/football/leagues/203.png",
-    "liga turquia": "https://media.api-sports.io/football/leagues/203.png",
-    "turkish super lig": "https://media.api-sports.io/football/leagues/203.png",
-    "1 lig turquia": "https://media.api-sports.io/football/leagues/204.png",
     "ekstraklasa": "https://media.api-sports.io/football/leagues/218.png",
-    "liga polaca": "https://media.api-sports.io/football/leagues/218.png",
-    "i liga polonia": "https://media.api-sports.io/football/leagues/219.png",
-    "scottish premiership": "https://media.api-sports.io/football/leagues/179.png",
-    "super league suiza": "https://media.api-sports.io/football/leagues/207.png",
-    "challenge league suiza": "https://media.api-sports.io/football/leagues/208.png",
-    "pro league belgica": "https://media.api-sports.io/football/leagues/144.png",
-    "challenger pro league": "https://media.api-sports.io/football/leagues/145.png",
-    "allsvenskan": "https://media.api-sports.io/football/leagues/185.png",
-    "superettan suecia": "https://media.api-sports.io/football/leagues/186.png",
-    "eliteserien": "https://media.api-sports.io/football/leagues/188.png",
-    "superliga dinamarca": "https://media.api-sports.io/football/leagues/189.png",
-    "veikkausliiga": "https://media.api-sports.io/football/leagues/190.png",
-    "austria bundesliga": "https://media.api-sports.io/football/leagues/169.png",
-    "greece super league": "https://media.api-sports.io/football/leagues/192.png",
-    "croatia hnl": "https://media.api-sports.io/football/leagues/171.png",
-    "czech first league": "https://media.api-sports.io/football/leagues/174.png",
-    "hungary nb i": "https://media.api-sports.io/football/leagues/195.png",
-    "romania liga i": "https://media.api-sports.io/football/leagues/220.png",
-    "romania liga 1": "https://media.api-sports.io/football/leagues/220.png",
-    "bulgaria first league": "https://media.api-sports.io/football/leagues/172.png",
-    "serbia super liga": "https://media.api-sports.io/football/leagues/224.png",
-    "slovakia super liga": "https://media.api-sports.io/football/leagues/225.png",
-    "slovenia prva liga": "https://media.api-sports.io/football/leagues/226.png",
-    "ukraine premier league": "https://media.api-sports.io/football/leagues/227.png",
-    "russia premier league": "https://media.api-sports.io/football/leagues/222.png",
-    "iceland urvalsdeild": "https://media.api-sports.io/football/leagues/197.png",
-    "wales cymru premier": "https://media.api-sports.io/football/leagues/229.png",
-    "ireland premier division": "https://media.api-sports.io/football/leagues/179.png",
     "champions league": "https://media.api-sports.io/football/leagues/2.png",
-    "liga de campeones": "https://media.api-sports.io/football/leagues/2.png",
-    "uefa champions league": "https://media.api-sports.io/football/leagues/2.png",
     "europa league": "https://media.api-sports.io/football/leagues/3.png",
-    "uefa europa league": "https://media.api-sports.io/football/leagues/3.png",
     "conference league": "https://media.api-sports.io/football/leagues/848.png",
-    "uefa conference league": "https://media.api-sports.io/football/leagues/848.png",
     "world cup": "https://media.api-sports.io/football/leagues/1.png",
-    "copa del mundo": "https://media.api-sports.io/football/leagues/1.png",
-    "mundial 2026": "https://media.api-sports.io/football/leagues/1.png",
     "mundial femenino": "https://media.api-sports.io/football/leagues/108.png",
     "mundial femenino 2027": "https://media.api-sports.io/football/leagues/108.png",
     "womens world cup": "https://media.api-sports.io/football/leagues/108.png",
-    "women world cup": "https://media.api-sports.io/football/leagues/108.png",
-    "fifa womens world cup": "https://media.api-sports.io/football/leagues/108.png",
-    "fifa womens world cup 2027": "https://media.api-sports.io/football/leagues/108.png",
-    "copa mundial femenina": "https://media.api-sports.io/football/leagues/108.png",
-    "euro championship": "https://media.api-sports.io/football/leagues/4.png",
-    "eurocopa": "https://media.api-sports.io/football/leagues/4.png",
-    "euro femenina": "https://media.api-sports.io/football/leagues/109.png",
-    "womens euro": "https://media.api-sports.io/football/leagues/109.png",
     "copa america": "https://media.api-sports.io/football/leagues/9.png",
     "copa libertadores": "https://media.api-sports.io/football/leagues/13.png",
-    "conmebol libertadores": "https://media.api-sports.io/football/leagues/13.png",
     "copa sudamericana": "https://media.api-sports.io/football/leagues/11.png",
-    "concacaf champions cup": "https://media.api-sports.io/football/leagues/16.png",
-    "concachampions": "https://media.api-sports.io/football/leagues/16.png",
-    "gold cup": "https://media.api-sports.io/football/leagues/22.png",
-    "copa oro": "https://media.api-sports.io/football/leagues/22.png",
-    "club world cup": "https://media.api-sports.io/football/leagues/15.png",
-    "mundial de clubes": "https://media.api-sports.io/football/leagues/15.png",
-    "africa cup": "https://media.api-sports.io/football/leagues/6.png",
-    "asian cup": "https://media.api-sports.io/football/leagues/7.png",
-    "afc champions league elite": "https://media.api-sports.io/football/leagues/17.png",
-    "caf champions league": "https://media.api-sports.io/football/leagues/12.png",
     "liga arabia saudita": "https://media.api-sports.io/football/leagues/307.png",
     "saudi pro league": "https://media.api-sports.io/football/leagues/307.png",
-    "liga saudi": "https://media.api-sports.io/football/leagues/307.png",
-    "qatar stars league": "https://media.api-sports.io/football/leagues/310.png",
-    "uae pro league": "https://media.api-sports.io/football/leagues/311.png",
-    "j1 league": "https://media.api-sports.io/football/leagues/313.png",
-    "japan j1 league": "https://media.api-sports.io/football/leagues/313.png",
-    "k league 1": "https://media.api-sports.io/football/leagues/314.png",
-    "indian super league": "https://media.api-sports.io/football/leagues/315.png",
-    "china super league": "https://media.api-sports.io/football/leagues/169.png",
-    "a league": "https://media.api-sports.io/football/leagues/188.png",
-    "australia a league": "https://media.api-sports.io/football/leagues/188.png",
-    "egypt premier league": "https://media.api-sports.io/football/leagues/344.png",
-    "morocco botola pro": "https://media.api-sports.io/football/leagues/348.png",
-    "tunisia ligue 1": "https://media.api-sports.io/football/leagues/355.png",
-    "algeria ligue 1": "https://media.api-sports.io/football/leagues/342.png",
-    "nigeria premier league": "https://media.api-sports.io/football/leagues/349.png",
-    "ghana premier league": "https://media.api-sports.io/football/leagues/346.png",
-    "kenya premier league": "https://media.api-sports.io/football/leagues/347.png",
-    "south africa psl": "https://media.api-sports.io/football/leagues/353.png",
+    "liga ecuador": "https://media.api-sports.io/football/leagues/289.png",
+    "liga pro ecuador": "https://media.api-sports.io/football/leagues/289.png",
+    "liga pro": "https://media.api-sports.io/football/leagues/289.png",
+    "brasileirao": "https://media.api-sports.io/football/leagues/71.png",
+    "primera division argentina": "https://media.api-sports.io/football/leagues/128.png",
+    "primera a colombia": "https://media.api-sports.io/football/leagues/239.png",
+    "【entity-atp¦canonical_name=ATP】": "https://media.api-sports.io/tennis/leagues/1.png",
+    "【entity-wta¦canonical_name=WTA】": "https://media.api-sports.io/tennis/leagues/2.png",
+    "tenis": "https://media.api-sports.io/tennis/leagues/1.png",
+    "formula 1": "https://media.api-sports.io/formula-1/leagues/1.png",
+    "【entity-f1¦canonical_name=F1】": "https://media.api-sports.io/formula-1/leagues/1.png",
 }
 
 def normalizar(s):
@@ -296,20 +190,37 @@ def normalizar(s):
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
-def buscar_logo_liga(league_event, league_parent):
-    candidatos = []
-    if league_event:
-        candidatos.append(league_event)
-    if league_parent and league_parent != league_event:
-        candidatos.append(league_parent)
+def buscar_logo_liga(league_parent, league_event, code_event):
+    parent_norm = normalizar(league_parent)
+    event_norm = normalizar(league_event)
+    code_norm = (code_event or "").strip().upper()
+    code_norm_limpio = re.sub(r"[^A-Z0-9]", "", code_norm)
+    texto_completo = f"{parent_norm} {event_norm} {code_norm_limpio.lower()}"
+    if "【entity-nba¦canonical_name=NBA】" in texto_completo or "national basketball association" in texto_completo:
+        return LOGO_NBA
+    if "boxeo" in texto_completo or "boxing" in texto_completo or code_norm_limpio in ["BOX", "BOXEO", "WBC", "WBA", "IBF", "【entity-WBO¦canonical_name=WBO】"] or " wbc " in f" {texto_completo} " or " wba " in f" {texto_completo} ":
+        return LOGO_BOX
+    if "【entity-nfl¦canonical_name=NFL】" in texto_completo or "national football league" in texto_completo:
+        return LOGO_NFL
+    if "【entity-mlb¦canonical_name=MLB】" in texto_completo or "【entity-major league baseball¦canonical_name=Major League Baseball】" in texto_completo:
+        return LOGO_MLB
+    if "【entity-nhl¦canonical_name=NHL】" in texto_completo or "national hockey league" in texto_completo:
+        return LOGO_NHL
+    if "ufc" in texto_completo or "mma" in texto_completo:
+        return LOGO_UFC
+    if code_norm_limpio and code_norm_limpio in CODE_TO_LOGO:
+        return CODE_TO_LOGO[code_norm_limpio]
+    for nombre, codigo in [(event_norm, code_norm_limpio), (parent_norm, code_norm_limpio)]:
+        if nombre and codigo and (nombre, codigo) in LOGOS_POR_LIGA_CODIGO:
+            return LOGOS_POR_LIGA_CODIGO[(nombre, codigo)]
+    for nombre in [event_norm, parent_norm]:
+        if nombre and nombre in LOGOS_LIGAS:
+            return LOGOS_LIGAS[nombre]
     mejor_logo = ""
     mejor_score = 0
-    for nombre_raw in candidatos:
-        nombre = normalizar(nombre_raw)
+    for nombre in [event_norm, parent_norm]:
         if not nombre:
             continue
-        if nombre in LOGOS_LIGAS:
-            return LOGOS_LIGAS[nombre]
         for clave, logo in LOGOS_LIGAS.items():
             score = 0
             if clave == nombre:
@@ -319,18 +230,17 @@ def buscar_logo_liga(league_event, league_parent):
             elif nombre in clave:
                 score = len(nombre) * 10
             else:
-                tokens_nombre = set(nombre.split())
-                tokens_clave = set(clave.split())
-                comun = tokens_nombre & tokens_clave
+                comun = set(nombre.split()) & set(clave.split())
                 if comun:
                     score = len(comun) * 5
-                    if len(tokens_nombre) == len(comun) or len(tokens_clave) == len(comun):
-                        score += 20
             if score > mejor_score:
                 mejor_score = score
                 mejor_logo = logo
     if mejor_score >= 10:
         return mejor_logo
+    for (clave_nombre, clave_codigo), logo in LOGOS_POR_LIGA_CODIGO.items():
+        if clave_nombre in [event_norm, parent_norm]:
+            return logo
     return ""
 
 def obtener_dominios():
@@ -413,8 +323,9 @@ def main():
                 elif logo_padre:
                     logo_final = logo_padre
                 else:
-                    league_event = event.get("league", "") or event.get("leagueName", "") or event.get("competition", "") or ""
-                    logo_final = buscar_logo_liga(league_event, league_parent)
+                    league_event = event.get("league", "") or event.get("leagueName", "") or event.get("competition", "") or event.get("tournament", "") or ""
+                    code_event = event.get("code", "") or event.get("countryCode", "") or event.get("country_code", "") or event.get("leagueCode", "") or event.get("league_code", "") or ""
+                    logo_final = buscar_logo_liga(league_parent, league_event, code_event)
                     if not logo_final:
                         logo_final = LOGO_DEFAULT
                 homelogo = limpiar_logo(event.get("homeLogo", ""))
