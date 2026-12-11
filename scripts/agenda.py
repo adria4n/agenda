@@ -4,6 +4,7 @@ import json
 import urllib.request
 import urllib.parse
 import re
+import unicodedata
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -13,13 +14,51 @@ PATH = "/eventos.json"
 VERI = "https://streamveri.xyz"
 LOGO_DEFAULT = "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png"
 
-# Tu key de API-Football - solo en el servidor
 API_KEY = "44217c6c89cfd28d1ce9e4b0f80fb54d"
 API_FOOTBALL = "https://v3.football.api-sports.io"
 
-# Cache para no gastar tus 100 requests buscando el mismo equipo 50 veces
-_cache_equipos = {}
 _cache_ligas = {}
+
+# Como tu API dice "Liga Arabia Saudita" y API-Football dice "Saudi Pro League",
+# aquí van las coincidencias
+ALIAS_LIGAS = {
+    "liga arabia saudita": "Saudi Pro League",
+    "liga mx": "Liga MX",
+    "liga bbva mx": "Liga MX",
+    "liga expansion mx": "Liga Expansion MX",
+    "la liga": "La Liga",
+    "liga española": "La Liga",
+    "premier league": "Premier League",
+    "liga inglesa": "Premier League",
+    "serie a": "Serie A",
+    "liga italiana": "Serie A",
+    "bundesliga": "Bundesliga",
+    "liga alemana": "Bundesliga",
+    "ligue 1": "Ligue 1",
+    "liga francesa": "Ligue 1",
+    "ligue 2": "Ligue 2",
+    "primeira liga": "Primeira Liga",
+    "liga portuguesa": "Primeira Liga",
+    "eredivisie": "Eredivisie",
+    "liga holandesa": "Eredivisie",
+    "championship": "Championship",
+    "champions league": "UEFA Champions League",
+    "europa league": "UEFA Europa League",
+    "conference league": "UEFA Europa Conference League",
+    "brasileirao": "Serie A Brazil",
+    "primera division argentina": "Liga Profesional Argentina",
+    "primera division": "Primera Division",
+    "mls": "【entity-Major League Soccer¦canonical_name=Major League Soccer】",
+    "liga pro ecuador": "Liga Pro",
+    "primera a colombia": "Primera A",
+}
+
+def normalizar(s):
+    s = (s or "").lower().strip()
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+    s = re.sub(r"[^a-z0-9 ]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
 
 def api_football_get(path):
     req = urllib.request.Request(
@@ -29,46 +68,53 @@ def api_football_get(path):
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.loads(r.read().decode())
 
-def obtener_logo_equipo(nombre):
-    nombre = (nombre or "").strip()
-    if not nombre:
-        return ""
-    if nombre in _cache_equipos:
-        return _cache_equipos[nombre]
-    try:
-        # Busca equipo por nombre: 【entity-América¦canonical_name=Club América】, 【entity-Chivas¦canonical_name=Chivas】, 【entity-Real Madrid¦canonical_name=Real Madrid】...
-        data = api_football_get("/teams?search=" + urllib.parse.quote(nombre))
-        resp = data.get("response", [])
-        if resp:
-            team = resp[0]["team"]
-            logo = f"https://media.api-sports.io/football/teams/{team['id']}.png"
-            _cache_equipos[nombre] = logo
-            print(f"  Logo equipo encontrado: {nombre} -> {logo}")
-            return logo
-    except Exception as e:
-        print(f"  No se pudo buscar logo equipo {nombre}: {e}")
-    _cache_equipos[nombre] = ""
-    return ""
+def obtener_logo_liga_por_coincidencia(league_name):
+    """Solo busca el logo de la LIGA por coincidencia de nombre."""
+    if league_name in _cache_ligas:
+        return _cache_ligas[league_name]
 
-def obtener_logo_liga(nombre):
-    nombre = (nombre or "").strip()
-    if not nombre:
-        return ""
-    if nombre in _cache_ligas:
-        return _cache_ligas[nombre]
-    try:
-        # Busca liga por nombre: Liga MX, LaLiga, Premier League...
-        data = api_football_get("/leagues?search=" + urllib.parse.quote(nombre))
-        resp = data.get("response", [])
-        if resp:
-            league = resp[0]["league"]
-            logo = f"https://media.api-sports.io/football/leagues/{league['id']}.png"
-            _cache_ligas[nombre] = logo
-            print(f"  Logo liga encontrado: {nombre} -> {logo}")
-            return logo
-    except Exception as e:
-        print(f"  No se pudo buscar logo liga {nombre}: {e}")
-    _cache_ligas[nombre] = ""
+    nombre_norm = normalizar(league_name)
+    # 1. Si tiene alias, usa ese nombre para buscar
+    buscar = ALIAS_LIGAS.get(nombre_norm, league_name)
+
+    intentos = []
+    intentos.append(buscar)
+    # 2. Si el nombre tiene varias palabras, prueba con cada palabra clave
+    # Ej: "Liga Arabia Saudita" -> prueba "Arabia Saudita", "Arabia", "Saudita"
+    palabras = nombre_norm.split()
+    for p in palabras:
+        if len(p) > 3 and p not in ["liga", "league", "primera", "segunda", "division"]:
+            intentos.append(p)
+
+    for q in intentos:
+        try:
+            data = api_football_get("/leagues?search=" + urllib.parse.quote(q))
+            resp = data.get("response", [])
+            for r in resp:
+                api_nombre = normalizar(r["league"]["name"])
+                # Coincidencia: si alguna palabra del nombre de tu API está en el nombre de API-Football, o viceversa
+                # Ej: "arabia saudita" en "saudi pro league" -> no, por eso usamos alias primero
+                # Pero para "Liga MX" -> "liga mx" en "liga mx" -> sí
+                tokens_tu = set(nombre_norm.split())
+                tokens_api = set(api_nombre.split())
+                # Si comparten al menos 1 palabra importante, o el alias coincide
+                if q.lower() == r["league"]["name"].lower() or tokens_tu & tokens_api:
+                    logo = f"https://media.api-sports.io/football/leagues/{r['league']['id']}.png"
+                    print(f"  Logo liga encontrado: {league_name} -> {r['league']['name']} -> {logo}")
+                    _cache_ligas[league_name] = logo
+                    return logo
+            # Si el primer intento con alias ya dio 1 resultado, úsalo directo
+            if resp and q == buscar:
+                league = resp[0]["league"]
+                logo = f"https://media.api-sports.io/football/leagues/{league['id']}.png"
+                print(f"  Logo liga por alias: {league_name} -> {league['name']} -> {logo}")
+                _cache_ligas[league_name] = logo
+                return logo
+        except Exception as e:
+            print(f"  Fallo buscando liga {q}: {e}")
+
+    print(f"  No hay logo en API-Football para: {league_name}, usa fallback")
+    _cache_ligas[league_name] = ""
     return ""
 
 def obtener_dominios():
@@ -116,23 +162,26 @@ def format_time(dt):
 def clean_name(name):
     return name.strip() if name else ""
 
-def limpiar_logo(valor):
-    valor = (valor or "").strip()
-    if not valor.startswith("http"):
-        return ""
-    return valor
-
 def main():
     data = obtener_json()
-
     hoy = datetime.now(CDMX).date()
     streams = []
 
     for sport in data.get("sports", []):
         for league in sport.get("leagues", []):
             league_name = league.get("name", "Sin liga")
-            # Logo de liga: si viene vacío, lo busca en API-Football
-            league_logo_cache = None
+
+            # --- SOLO LOGO DE LIGA ---
+            # Si viene en la API de streamxhd, lo usa tal cual
+            # Si viene vacío "", lo busca en API-Football por coincidencia de nombre
+            # Si no hay, usa fallback
+            logo_liga = (league.get("logo", "") or "").strip()
+            if not logo_liga.startswith("http"):
+                logo_liga = ""
+            if not logo_liga:
+                logo_liga = obtener_logo_liga_por_coincidencia(league_name)
+            if not logo_liga:
+                logo_liga = LOGO_DEFAULT
 
             for event in league.get("events", []):
                 dt = parse_time(event.get("time", ""), event.get("timezone", "America/Lima"))
@@ -141,68 +190,43 @@ def main():
 
                 home = clean_name(event.get("homeTeam"))
                 away = clean_name(event.get("awayTeam"))
-                
                 if home and away:
                     title = f"{home} vs. {away}"
                 else:
                     title = clean_name(event.get("title", "Evento"))
 
                 time_str = format_time(dt)
-                
-                # --- AQUÍ ESTÁ EL CAMBIO QUE PEDISTE ---
-                # Si logo está vacío, lo OBTIENE, no usa fallback
-                logo = limpiar_logo(event.get("logo", ""))
-                if not logo:
-                    if league_logo_cache is None:
-                        league_logo_cache = obtener_logo_liga(league_name)
-                    logo = league_logo_cache
 
-                homelogo = limpiar_logo(event.get("homeLogo", ""))
-                if not homelogo and home:
-                    homelogo = obtener_logo_equipo(home)
+                # homeLogo y awayLogo NO se tocan, quedan como vienen
+                homelogo = (event.get("homeLogo", "") or "").strip()
+                awaylogo = (event.get("awayLogo", "") or "").strip()
 
-                awaylogo = limpiar_logo(event.get("awayLogo", ""))
-                if not awaylogo and away:
-                    awaylogo = obtener_logo_equipo(away)
-
-                # Solo si de plano ni API-Football lo encontró, usa fallback
-                if not logo:
-                    logo = LOGO_DEFAULT
-                if not homelogo:
-                    homelogo = logo
-                if not awaylogo:
-                    awaylogo = logo
-                
                 servers = [s for s in event.get("servers", []) if s.get("active", True)]
-                
                 if not servers:
                     continue
-                
+
                 for i, server in enumerate(servers):
                     server_name = server.get("name", f"Server {i+1}").strip()
                     url = server.get("url", "")
                     if not url:
                         continue
-                    
+
                     base_nombre = f"{league_name} / {title}"
                     if time_str:
                         base_nombre += f" {time_str}"
-                    
                     nombre = f"{base_nombre} - {server_name}"
-                    
+
                     item = {
                         "nombre": nombre,
-                        "logo": logo,
+                        "logo": logo_liga,  # <-- este es el único que se rellena si está vacío
                         "homelogo": homelogo,
                         "awaylogo": awaylogo,
                         "url": url,
                         "_dt": dt
                     }
-                    
                     streams.append(item)
 
     streams.sort(key=lambda x: x["_dt"])
-
     for s in streams:
         s.pop("_dt", None)
 
@@ -217,10 +241,6 @@ def main():
 
     print(f"\nListo! {len(streams)} streams de hoy.")
     print("Archivo: agenda.json")
-
-    print("\n--- Preview ---")
-    for s in streams[:20]:
-        print(f"  {s['nombre']} | logo={s['logo']}")
 
 if __name__ == "__main__":
     main()
