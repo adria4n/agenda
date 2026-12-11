@@ -1,6 +1,6 @@
 {
   "total": 23,
-  "generado": "2026-12-11 16:22 CDMX",
+  "generado": "2026-12-11 16:25 CDMX",
   "streams": [
     {
       "nombre": "Liga Arabia Saudita / Al Qadisiya vs. Al Fateh 5:40AM - FOX Deportes USA",
@@ -144,14 +144,14 @@
     },
     {
       "nombre": "NBA Cup / San Antonio Spurs vs. Boston Celtics 7:00PM - NBA League Pass 1",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/basketball/leagues/12.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=nba1"
     },
     {
       "nombre": "NBA Cup / San Antonio Spurs vs. Boston Celtics 7:00PM - Prime Video 1",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/basketball/leagues/12.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=amazon1"
