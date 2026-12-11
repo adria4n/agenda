@@ -1,6 +1,6 @@
 {
   "total": 23,
-  "generado": "2026-12-11 15:36 CDMX",
+  "generado": "2026-12-11 15:42 CDMX",
   "streams": [
     {
       "nombre": "Liga Arabia Saudita / Al Qadisiya vs. Al Fateh 5:40AM - FOX Deportes USA",
@@ -18,14 +18,14 @@
     },
     {
       "nombre": "Mundial Femenino 2027 / Sorteo Final 10:30AM - DSports PE",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://media.api-sports.io/football/leagues/108.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
     },
     {
       "nombre": "Superliga Turquía / Çorum FK vs. Amedspor 11:00AM - Disney",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/48/image",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney1"
@@ -46,14 +46,14 @@
     },
     {
       "nombre": "Next Gen ATP Finals / Round Robin vs. Día 3 12:30PM - Disney +",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1/image",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney3"
     },
     {
       "nombre": "Next Gen ATP Finals / Round Robin vs. Día 3 12:30PM - ESPN 4",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/1/image",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=espn4"
@@ -95,7 +95,7 @@
     },
     {
       "nombre": "Ligue 1 / Auxerre vs. Toulouse 1:45PM - Disney +",
-      "logo": "https://media.api-sports.io/football/leagues/61.png",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=disney6"
@@ -137,21 +137,21 @@
     },
     {
       "nombre": "Liga Ecuador / Mushuc Runa vs. Deportivo Cuenca 2:30PM - Zapping Sports",
-      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
     },
     {
       "nombre": "NBA Cup / San Antonio Spurs vs. Boston Celtics 7:00PM - NBA League Pass 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=nba1"
     },
     {
       "nombre": "NBA Cup / San Antonio Spurs vs. Boston Celtics 7:00PM - Prime Video 1",
-      "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image",
+      "logo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "homelogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "awaylogo": "https://raw.githubusercontent.com/adria4n/agenda/refs/heads/main/logo.png",
       "url": "https://streamxhd1.com/live1.php?stream=amazon1"
